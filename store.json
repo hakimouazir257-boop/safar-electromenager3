@@ -1,0 +1,110 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Samsung Galaxy A55 5G",
+      "category": "phones",
+      "brand": "Samsung",
+      "price": 89900,
+      "oldPrice": 95900,
+      "monthly": 8990,
+      "months": 10,
+      "tag": "Populaire",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&w=900&q=85",
+      "description": "Un smartphone élégant avec un écran immersif, un appareil photo polyvalent et une connectivité 5G."
+    },
+    {
+      "id": 2,
+      "name": "iPhone 13 – 128 Go",
+      "category": "phones",
+      "brand": "Apple",
+      "price": 119000,
+      "oldPrice": null,
+      "monthly": 11900,
+      "months": 10,
+      "tag": "Sélection",
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=900&q=85",
+      "description": "Une expérience fluide, un superbe écran et un système photo avancé."
+    },
+    {
+      "id": 3,
+      "name": "Redmi Note 13 Pro",
+      "category": "phones",
+      "brand": "Xiaomi",
+      "price": 64900,
+      "oldPrice": 69900,
+      "monthly": 6490,
+      "months": 10,
+      "tag": "Bon plan",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=900&q=85",
+      "description": "Un excellent équilibre entre performances, photographie et autonomie."
+    },
+    {
+      "id": 4,
+      "name": "Téléviseur Smart 55” 4K",
+      "category": "home",
+      "brand": "Samsung",
+      "price": 139000,
+      "oldPrice": null,
+      "monthly": 13900,
+      "months": 10,
+      "tag": "4K UHD",
+      "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=900&q=85",
+      "description": "Profitez de vos films et séries sur un grand écran 4K avec une image détaillée."
+    },
+    {
+      "id": 5,
+      "name": "Réfrigérateur No Frost",
+      "category": "home",
+      "brand": "Condor",
+      "price": 128000,
+      "oldPrice": 134000,
+      "monthly": 12800,
+      "months": 10,
+      "tag": "Essentiel",
+      "image": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=900&q=85",
+      "description": "Un réfrigérateur spacieux conçu pour conserver vos aliments dans de bonnes conditions."
+    },
+    {
+      "id": 6,
+      "name": "Machine à laver 8 kg",
+      "category": "home",
+      "brand": "LG",
+      "price": 112000,
+      "oldPrice": null,
+      "monthly": 11200,
+      "months": 10,
+      "tag": "Maison",
+      "image": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=900&q=85",
+      "description": "Un lavage pratique au quotidien avec plusieurs programmes adaptés à vos besoins."
+    },
+    {
+      "id": 7,
+      "name": "Air Fryer Digital 6L",
+      "category": "home",
+      "brand": "Moulinex",
+      "price": 24500,
+      "oldPrice": 27900,
+      "monthly": 2450,
+      "months": 10,
+      "tag": "Prix doux",
+      "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=900&q=85",
+      "description": "Préparez des repas croustillants avec peu ou pas d’huile."
+    },
+    {
+      "id": 8,
+      "name": "Écouteurs sans fil",
+      "category": "phones",
+      "brand": "Xiaomi",
+      "price": 8900,
+      "oldPrice": null,
+      "monthly": 890,
+      "months": 10,
+      "tag": "Accessoire",
+      "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85",
+      "description": "Des écouteurs compacts pour écouter votre musique et passer vos appels."
+    }
+  ],
+  "requests": [],
+  "messages": []
+}
